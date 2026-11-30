@@ -1,6 +1,6 @@
 {
-  "count": 735,
-  "refreshed_at": "2026-11-29T20:38:54.424001+00:00",
+  "count": 737,
+  "refreshed_at": "2026-11-30T08:36:20.229891+00:00",
   "errors": [],
   "watches": [
     {
@@ -3024,26 +3024,6 @@
       "value_delta": -8157
     },
     {
-      "id": "cv-3006647634",
-      "source": "carvana",
-      "title": "2014 Porsche Cayman",
-      "url": "https://www.carvana.com/vehicle/4770101",
-      "price": 36990,
-      "year": 2014,
-      "mileage": 66046,
-      "location": "Fairburn, GA",
-      "status": "active",
-      "thumbnail": "https://partners.fastly.carvana.io/render/u6p0mxmzuoqeepy7p203.jpg?o=BF-SecondaryLogo-WhiteText2-B",
-      "notes": "Knee Air Bags, Side Air Bags, Head Curta in Air Bags, Dual Air Bags, CD/MP3 (Sing le Disc), ",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 40000,
-      "value_score": 62.5,
-      "value_label": "Fair value",
-      "value_delta": -3010
-    },
-    {
       "id": "cgu-463664900",
       "source": "cargurus",
       "title": "2018 Porsche 718 Cayman",
@@ -4864,6 +4844,26 @@
       "value_delta": 389
     },
     {
+      "id": "cmp-984bb12d-3915-43a3-a773-8a3cff0c6f8e",
+      "source": "cars.com",
+      "title": "2010 Porsche Cayman Cayman",
+      "url": "https://www.cars.com/vehicledetail/984bb12d-3915-43a3-a773-8a3cff0c6f8e/",
+      "price": 24200,
+      "year": 2010,
+      "mileage": 92100,
+      "location": "FLOWER MOUND, TX",
+      "status": "active",
+      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/276f1da4-4790-4240-a8aa-94f043b3032c/dad3ad9e-6f58-4f11-a1f4-0fb4f4aa982f.jpeg",
+      "notes": "Very clean 2010 Porsche Cayman (987.2 ge neration) with PDK 7-speed auto.  Classi c arctic s",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 24100,
+      "value_score": 49.3,
+      "value_label": "Fair value",
+      "value_delta": 100
+    },
+    {
       "id": "cm-e677b0b4-81b5-4456-9306-d6c0d402a55e",
       "source": "cars.com",
       "title": "2018 Porsche 718 Cayman",
@@ -5624,6 +5624,26 @@
       "value_delta": 1924
     },
     {
+      "id": "eb-v1|940133052971|0",
+      "source": "ebay",
+      "title": "2021 Porsche Cayman T",
+      "url": "https://www.ebay.com/itm/940133052971",
+      "price": 57400,
+      "year": 2021,
+      "mileage": 55079,
+      "location": "Salina, KS",
+      "status": "active",
+      "thumbnail": "https://i.ebayimg.com/images/g/QlwAAeSw0SprCHXX/s-l1200.jpg",
+      "notes": "New Vehicles come with a full-factory wa rranty. Used vehicles may have a remaini ng-factory",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 55800,
+      "value_score": 45.2,
+      "value_label": "Fair value",
+      "value_delta": 1600
+    },
+    {
       "id": "cgu-465371574",
       "source": "cargurus",
       "title": "2017 Porsche 718 Cayman",
@@ -6042,6 +6062,26 @@
       "value_score": 42.3,
       "value_label": "Soft value",
       "value_delta": 1298
+    },
+    {
+      "id": "cv-3006554703",
+      "source": "carvana",
+      "title": "2014 Porsche Cayman",
+      "url": "https://www.carvana.com/vehicle/4714377",
+      "price": 39990,
+      "year": 2014,
+      "mileage": 77461,
+      "location": "Houston, TX",
+      "status": "active",
+      "thumbnail": "https://partners.fastly.carvana.io/render/x3idjevzadi22sc8ga3p.jpg?o=BF-SecondaryLogo-WhiteText2-B",
+      "notes": "Fog Lights, Rear Spoiler, Dual Air Bags,  Side Air Bags, Knee Air Bags, Head Curt ain Air Ba",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 38200,
+      "value_score": 42.2,
+      "value_label": "Soft value",
+      "value_delta": 1790
     },
     {
       "id": "cm-e608517e-6af3-46c6-80b8-94e82f080e3e",
@@ -10204,26 +10244,6 @@
       "value_delta": 12910
     },
     {
-      "id": "eb-v1|960239425801|0",
-      "source": "ebay",
-      "title": "2024 Porsche Cayman Style Edition",
-      "url": "https://www.ebay.com/itm/960239425801",
-      "price": 88995,
-      "year": 2024,
-      "mileage": 250,
-      "location": "Allentown, PA",
-      "status": "active",
-      "thumbnail": "https://i.ebayimg.com/images/g/VTsAAeSwB2hrBtsS/s-l1200.jpg",
-      "notes": "Auction123 (a service and listing/softwa re company) and the Seller has done his/ her best t",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 73800,
-      "value_score": 15.7,
-      "value_label": "Stretched",
-      "value_delta": 15195
-    },
-    {
       "id": "cm-07a044ec-34dc-4971-afef-f86f672fba6c",
       "source": "cars.com",
       "title": "2018 Porsche 718 Cayman GTS",
@@ -11462,6 +11482,26 @@
       "value_score": 0.0,
       "value_label": "Stretched",
       "value_delta": 7000
+    },
+    {
+      "id": "cmp-2fe06d70-665c-4b54-af3f-a7b6c7e20343",
+      "source": "cars.com",
+      "title": "2002 Honda S2000",
+      "url": "https://www.cars.com/vehicledetail/2fe06d70-665c-4b54-af3f-a7b6c7e20343/",
+      "price": 21500,
+      "year": 2002,
+      "mileage": 143000,
+      "location": "W HARTFORD, CT",
+      "status": "active",
+      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/e580d865-4c88-48ad-8f5d-89e065956e11/ec9fa861-6735-45ab-84b6-17da0fd386fa.jpeg",
+      "notes": "Nice 2002 S2000 with a rare totally red  leather interior. Absolutely fun to driv e with the",
+      "make": "Honda",
+      "model": "S2000",
+      "watch_id": "honda-s2000",
+      "fair_value": 14800,
+      "value_score": 0.0,
+      "value_label": "Stretched",
+      "value_delta": 6700
     },
     {
       "id": "cgu-446490164",
@@ -13304,10 +13344,10 @@
       "value_delta": 43716
     },
     {
-      "id": "eb-v1|237205363587|0",
+      "id": "eb-v1|237216532830|0",
       "source": "ebay",
       "title": "2012 Porsche Cayman R",
-      "url": "https://www.ebay.com/itm/237205363587",
+      "url": "https://www.ebay.com/itm/237216532830",
       "price": 82900,
       "year": 2012,
       "mileage": 39063,
