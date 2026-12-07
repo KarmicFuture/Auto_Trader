@@ -1,6 +1,6 @@
 {
-  "count": 714,
-  "refreshed_at": "2026-12-06T20:39:19.599282+00:00",
+  "count": 710,
+  "refreshed_at": "2026-12-07T08:27:08.831201+00:00",
   "errors": [],
   "watches": [
     {
@@ -348,7 +348,7 @@
       "source": "bringatrailer",
       "title": "12k-Mile 2014 Porsche Cayman",
       "url": "https://bringatrailer.com/listing/2014-porsche-cayman-71/",
-      "price": 16000,
+      "price": 16251,
       "year": 2014,
       "mileage": 12000,
       "location": null,
@@ -361,7 +361,7 @@
       "fair_value": 48700,
       "value_score": 100.0,
       "value_label": "Great value",
-      "value_delta": -32700
+      "value_delta": -32449
     },
     {
       "id": "124838394",
@@ -588,7 +588,7 @@
       "source": "bringatrailer",
       "title": "San Marino Blue 2022 Porsche 718 Cayman GTS 4.0 6-Speed",
       "url": "https://bringatrailer.com/listing/2022-porsche-718-cayman-gts-4-0-16/",
-      "price": 41500,
+      "price": 45000,
       "year": 2022,
       "mileage": null,
       "location": null,
@@ -601,7 +601,7 @@
       "fair_value": 101000,
       "value_score": 100.0,
       "value_label": "Great value",
-      "value_delta": -59500
+      "value_delta": -56000
     },
     {
       "id": "cm-e398107f-9693-4f89-aeb4-7a1389e38eaa",
@@ -3644,26 +3644,6 @@
       "value_delta": -2902
     },
     {
-      "id": "29170536",
-      "source": "carmax",
-      "title": "2018 Porsche 718 Cayman",
-      "url": "https://www.carmax.com/car/29170536",
-      "price": 56998,
-      "year": 2018,
-      "mileage": 28287,
-      "location": "Murrieta, CA",
-      "status": "active",
-      "thumbnail": "https://img2.carmax.com/assets/29170536/hero.jpg?width=800",
-      "notes": "Murrieta",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 59900,
-      "value_score": 58.1,
-      "value_label": "Fair value",
-      "value_delta": -2902
-    },
-    {
       "id": "cgu-465019111",
       "source": "cargurus",
       "title": "2007 Honda S2000 Roadster",
@@ -3862,26 +3842,6 @@
       "value_score": 57.1,
       "value_label": "Fair value",
       "value_delta": -1106
-    },
-    {
-      "id": "cv-3006763334",
-      "source": "carvana",
-      "title": "2022 Porsche 718 Cayman",
-      "url": "https://www.carvana.com/vehicle/4808518",
-      "price": 60590,
-      "year": 2022,
-      "mileage": 21321,
-      "location": "Riverside, CA",
-      "status": "active",
-      "thumbnail": "https://partners.fastly.carvana.io/render/wqdt94snpc265cq006u8.jpg?o=BF-SecondaryLogo-WhiteText2-B",
-      "notes": "Dual Power Seats, Heated Seats, Leather,  Ventilated Seats, Keyless Entry, Power  Trunk Rele",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 63200,
-      "value_score": 56.9,
-      "value_label": "Fair value",
-      "value_delta": -2610
     },
     {
       "id": "cgu-462725231",
@@ -4924,10 +4884,10 @@
       "value_delta": 100
     },
     {
-      "id": "eb-v1|327488031370|0",
+      "id": "eb-v1|327496184379|0",
       "source": "ebay",
       "title": "2020 Porsche Cayman Turbo",
-      "url": "https://www.ebay.com/itm/327488031370",
+      "url": "https://www.ebay.com/itm/327496184379",
       "price": 58495,
       "year": 2020,
       "mileage": 42287,
@@ -8071,10 +8031,10 @@
       "price": 73998,
       "year": 2024,
       "mileage": 9453,
-      "location": "Pleasanton, CA",
+      "location": "San Diego, CA",
       "status": "active",
       "thumbnail": "https://img2.carmax.com/assets/28964346/hero.jpg?width=800",
-      "notes": "Pleasanton",
+      "notes": "Kearny Mesa",
       "make": "Porsche",
       "model": "Cayman",
       "watch_id": "porsche-cayman",
@@ -10004,6 +9964,26 @@
       "value_delta": 23298
     },
     {
+      "id": "eb-v1|960282130262|0",
+      "source": "ebay",
+      "title": "2024 Porsche Cayman Style Edition",
+      "url": "https://www.ebay.com/itm/960282130262",
+      "price": 88995,
+      "year": 2024,
+      "mileage": 250,
+      "location": "Allentown, PA",
+      "status": "active",
+      "thumbnail": "https://i.ebayimg.com/images/g/704AAeSwAR1rFhSe/s-l1200.jpg",
+      "notes": "Auction123 (a service and listing/softwa re company) and the Seller has done his/ her best t",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 73800,
+      "value_score": 15.7,
+      "value_label": "Stretched",
+      "value_delta": 15195
+    },
+    {
       "id": "cm-07a044ec-34dc-4971-afef-f86f672fba6c",
       "source": "cars.com",
       "title": "2018 Porsche 718 Cayman GTS",
@@ -10382,6 +10362,26 @@
       "value_score": 11.1,
       "value_label": "Stretched",
       "value_delta": 10200
+    },
+    {
+      "id": "cmp-55393cfe-bde2-4853-a3b7-78f886484b04",
+      "source": "cars.com",
+      "title": "2016 Porsche Cayman Cayman Black Edition",
+      "url": "https://www.cars.com/vehicledetail/55393cfe-bde2-4853-a3b7-78f886484b04/",
+      "price": 60988,
+      "year": 2016,
+      "mileage": 16990,
+      "location": "RINGGOLD, GA",
+      "status": "active",
+      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/9d4da0aa-da22-4b47-be8c-2a387cd82f5e/b837c82e-de4b-441c-8f81-28dbcd2b05c5.jpeg",
+      "notes": "Selling my 2016 Porsche Cayman Black Edi tion (981) with only 16,964 original mil es, 2 owne",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 49300,
+      "value_score": 10.5,
+      "value_label": "Stretched",
+      "value_delta": 11688
     },
     {
       "id": "eb-v1|257887782060|0",
@@ -10984,26 +10984,6 @@
       "value_delta": 19184
     },
     {
-      "id": "cmp-55393cfe-bde2-4853-a3b7-78f886484b04",
-      "source": "cars.com",
-      "title": "2016 Porsche Cayman Cayman Black Edition",
-      "url": "https://www.cars.com/vehicledetail/55393cfe-bde2-4853-a3b7-78f886484b04/",
-      "price": 62900,
-      "year": 2016,
-      "mileage": 16964,
-      "location": "RINGGOLD, GA",
-      "status": "active",
-      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/9d4da0aa-da22-4b47-be8c-2a387cd82f5e/b837c82e-de4b-441c-8f81-28dbcd2b05c5.jpeg",
-      "notes": "Selling my 2016 Porsche Cayman Black Edi tion (981) with only 16,964 original mil es, 2 owne",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 49300,
-      "value_score": 4.0,
-      "value_label": "Stretched",
-      "value_delta": 13600
-    },
-    {
       "id": "cmp-5a034ddc-62a2-466b-bbec-bdcb624f36b1",
       "source": "cars.com",
       "title": "2008 Porsche Cayman Cayman",
@@ -11351,7 +11331,7 @@
       "price": 20220,
       "year": 2010,
       "mileage": 170483,
-      "location": "Arlington, TX",
+      "location": "Midlothian, TX",
       "status": "active",
       "thumbnail": "https://i.ebayimg.com/images/g/7QIAAeSwBz9q6Nbj/s-l960.jpg",
       "notes": "Most new vehicles come with a factory wa rranty and some used vehicles have a rem aining fac",
@@ -11682,26 +11662,6 @@
       "value_score": 0.0,
       "value_label": "Stretched",
       "value_delta": 7300
-    },
-    {
-      "id": "eb-v1|940071837104|0",
-      "source": "ebay",
-      "title": "2001 Honda S2000",
-      "url": "https://www.ebay.com/itm/940071837104",
-      "price": 27000,
-      "year": 2001,
-      "mileage": 121000,
-      "location": "Glendale, CA",
-      "status": "active",
-      "thumbnail": "https://i.ebayimg.com/images/g/MsAAAeSwJPhqsuXe/s-l640.jpg",
-      "notes": "- Exterior Color:\n- Silver Metallic\n- In terior Color:\n- Black\nBuy with confidenc e: as an e",
-      "make": "Honda",
-      "model": "S2000",
-      "watch_id": "honda-s2000",
-      "fair_value": 18500,
-      "value_score": 0.0,
-      "value_label": "Stretched",
-      "value_delta": 8500
     },
     {
       "id": "cgu-462142349",
@@ -12744,26 +12704,6 @@
       "value_delta": 21636
     },
     {
-      "id": "eb-v1|147689852691|0",
-      "source": "ebay",
-      "title": "2004 Honda S2000 Turbo",
-      "url": "https://www.ebay.com/itm/147689852691",
-      "price": 58975,
-      "year": 2004,
-      "mileage": 14800,
-      "location": "Winter Haven, FL",
-      "status": "active",
-      "thumbnail": "https://i.ebayimg.com/images/g/7n0AAeSwpEprAHLI/s-l1600.jpg",
-      "notes": "About this vehicle\nThe 2004 Honda S2000  is a modified vehicle with updated exter ior, inter",
-      "make": "Honda",
-      "model": "S2000",
-      "watch_id": "honda-s2000",
-      "fair_value": 42100,
-      "value_score": 0.0,
-      "value_label": "Stretched",
-      "value_delta": 16875
-    },
-    {
       "id": "cgu-447992765",
       "source": "cargurus",
       "title": "2000 Honda S2000 Roadster",
@@ -13662,26 +13602,6 @@
       "value_score": 0.0,
       "value_label": "Stretched",
       "value_delta": 39698
-    },
-    {
-      "id": "abt-557816981",
-      "source": "autobytel",
-      "title": "2025 Porsche 718 Cayman GTS",
-      "url": "//www.autotempest.com/details/abt-557816981",
-      "price": 129591,
-      "year": 2025,
-      "mileage": 6376,
-      "location": "Newark, DE",
-      "status": "active",
-      "thumbnail": "https://images.autotrader.com/hn/c/afe6e49132cf45129146a904f82ad8cc.jpg",
-      "notes": "Porsche Delaware CPO - Certified Pre-Owned--This 2025 Por sche 718 Cayman GTS delivers thrilling p erformance",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 78500,
-      "value_score": 0.0,
-      "value_label": "Stretched",
-      "value_delta": 51091
     },
     {
       "id": "cm-f089a237-fa87-4d7f-adac-85f5be2d2dd7",
