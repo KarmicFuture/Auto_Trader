@@ -1,6 +1,6 @@
 {
   "count": 718,
-  "refreshed_at": "2026-12-16T21:10:44.015032+00:00",
+  "refreshed_at": "2026-12-17T06:01:26.310639+00:00",
   "errors": [],
   "watches": [
     {
@@ -23,6 +23,26 @@
     }
   ],
   "listings": [
+    {
+      "id": "128229636",
+      "source": "bringatrailer",
+      "title": "4k-Mile 2022 Porsche 718 Cayman GT4 6-Speed",
+      "url": "https://bringatrailer.com/listing/2022-porsche-718-cayman-gt4-47/",
+      "price": 26,
+      "year": 2022,
+      "mileage": 4000,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/2022_porsche_718-cayman-gt4_2022_porsche_718-cayman-gt4_3cb42afc-d31e-43e7-b02c-db45bd87ef6c-hhXKYE-c16ebdd164bca71ffec9baf5b32f9a80-69ea712f704800eabf7298-d9566959e1980a3c2dcc8efba4a7fe2f.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 120000,
+      "value_score": 100.0,
+      "value_label": "Great value",
+      "value_delta": -119974
+    },
     {
       "id": "122519937",
       "source": "bringatrailer",
@@ -508,7 +528,7 @@
       "source": "bringatrailer",
       "title": "2016 Porsche Cayman GT4",
       "url": "https://bringatrailer.com/listing/2016-porsche-cayman-gt4-264/",
-      "price": 30000,
+      "price": 32000,
       "year": 2016,
       "mileage": null,
       "location": null,
@@ -521,7 +541,7 @@
       "fair_value": 107800,
       "value_score": 100.0,
       "value_label": "Great value",
-      "value_delta": -77800
+      "value_delta": -75800
     },
     {
       "id": "cm-6b154a22-ec81-46e1-bfd3-02385ca5a013",
@@ -568,7 +588,7 @@
       "source": "bringatrailer",
       "title": "26k-Kilometer 2019 Porsche 718 Cayman GT4 Clubsport Competition",
       "url": "https://bringatrailer.com/listing/2019-porsche-718-cayman-gt4-clubsport-competition-2/",
-      "price": 42000,
+      "price": 60000,
       "year": 2019,
       "mileage": null,
       "location": null,
@@ -581,7 +601,7 @@
       "fair_value": 109900,
       "value_score": 100.0,
       "value_label": "Great value",
-      "value_delta": -67900
+      "value_delta": -49900
     },
     {
       "id": "cm-23255de5-ab42-4d5c-ba80-ed51c8fc6436",
@@ -4064,26 +4084,6 @@
       "value_delta": -4911
     },
     {
-      "id": "eb-v1|820476320155|0",
-      "source": "ebay",
-      "title": "2021 Porsche Cayman Turbo Sedan 4D",
-      "url": "https://www.ebay.com/itm/820476320155",
-      "price": 60895,
-      "year": 2021,
-      "mileage": 18900,
-      "location": "Hollywood, FL",
-      "status": "active",
-      "thumbnail": "https://i.ebayimg.com/images/g/R2QAAeSwimhqwt1c/s-l640.jpg",
-      "notes": "Most new vehicles come with a factory wa rranty and some used vehicles have a rem aining fac",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 63700,
-      "value_score": 57.3,
-      "value_label": "Fair value",
-      "value_delta": -2805
-    },
-    {
       "id": "cm-99ae8f29-98d9-4d6d-94cf-22d97921391a",
       "source": "cars.com",
       "title": "2004 Honda S2000",
@@ -5304,10 +5304,10 @@
       "value_delta": 389
     },
     {
-      "id": "eb-v1|327504269825|0",
+      "id": "eb-v1|327512236040|0",
       "source": "ebay",
       "title": "2020 Porsche Cayman Turbo",
-      "url": "https://www.ebay.com/itm/327504269825",
+      "url": "https://www.ebay.com/itm/327512236040",
       "price": 58495,
       "year": 2020,
       "mileage": 42287,
@@ -5744,6 +5744,26 @@
       "value_delta": 575
     },
     {
+      "id": "29348518",
+      "source": "carmax",
+      "title": "2019 Porsche 718 Cayman S",
+      "url": "https://www.carmax.com/car/29348518",
+      "price": 61998,
+      "year": 2019,
+      "mileage": 52632,
+      "location": "Irvine, CA",
+      "status": "active",
+      "thumbnail": "https://img2.carmax.com/assets/29348518/hero.jpg?width=800",
+      "notes": "Irvine",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 61200,
+      "value_score": 47.8,
+      "value_label": "Fair value",
+      "value_delta": 798
+    },
+    {
       "id": "cgu-456730473",
       "source": "cargurus",
       "title": "2019 Porsche 718 Cayman GTS",
@@ -6004,26 +6024,6 @@
       "value_delta": 2188
     },
     {
-      "id": "cv-3007194374",
-      "source": "carvana",
-      "title": "2014 Porsche Cayman",
-      "url": "https://www.carvana.com/vehicle/4973959",
-      "price": 44590,
-      "year": 2014,
-      "mileage": 42814,
-      "location": "Chandler, AZ",
-      "status": "active",
-      "thumbnail": "https://partners.fastly.carvana.io/render/qx0yuo6mfuhdgvqr10y4.jpg?o=BF-SecondaryLogo-WhiteText2-B",
-      "notes": "ABS (4-Wheel), Traction Control, Hill St art Assist, Daytime Running Lights, Bi-H ID Headlam",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 43700,
-      "value_score": 46.6,
-      "value_label": "Fair value",
-      "value_delta": 890
-    },
-    {
       "id": "cgu-466459465",
       "source": "cargurus",
       "title": "2018 Porsche 718 Cayman GTS",
@@ -6202,6 +6202,26 @@
       "value_score": 44.7,
       "value_label": "Soft value",
       "value_delta": 795
+    },
+    {
+      "id": "cv-3007179155",
+      "source": "carvana",
+      "title": "2014 Porsche Cayman",
+      "url": "https://www.carvana.com/vehicle/4985180",
+      "price": 46990,
+      "year": 2014,
+      "mileage": 31796,
+      "location": "Winder, GA",
+      "status": "active",
+      "thumbnail": "https://partners.fastly.carvana.io/render/3swtbrythnycqkcsjpo.jpg?o=BF-SecondaryLogo-WhiteText2-B",
+      "notes": "\"6-Cyl, 2.7 Liter, Auto, 7-Spd w/PDK Man ual, Manual, 6-Spd, RWD, Rear Spoiler, F og Lights,",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 45500,
+      "value_score": 44.5,
+      "value_label": "Soft value",
+      "value_delta": 1490
     },
     {
       "id": "cm-78ccc2b0-5adf-469f-8cb7-b18948c23004",
@@ -8884,26 +8904,6 @@
       "value_delta": 8998
     },
     {
-      "id": "127647194",
-      "source": "bringatrailer",
-      "title": "3,900-Mile 2020 Porsche 718 Cayman GT4 6-Speed",
-      "url": "https://bringatrailer.com/listing/2020-porsche-718-cayman-gt4-49/",
-      "price": 126000,
-      "year": 2020,
-      "mileage": null,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/11/20140419-DSC_0736-4-scaled-1c5a415b935460d208526ce56ae325a8.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 110600,
-      "value_score": 26.8,
-      "value_label": "Stretched",
-      "value_delta": 15400
-    },
-    {
       "id": "cm-07a044ec-34dc-4971-afef-f86f672fba6c",
       "source": "cars.com",
       "title": "2018 Porsche 718 Cayman GTS",
@@ -9082,26 +9082,6 @@
       "value_score": 25.9,
       "value_label": "Stretched",
       "value_delta": 10837
-    },
-    {
-      "id": "cmp-e97c82a5-cc5c-48fc-bdd9-b6a756c0b83a",
-      "source": "cars.com",
-      "title": "2024 Porsche 718 Cayman Cayman",
-      "url": "https://www.cars.com/vehicledetail/e97c82a5-cc5c-48fc-bdd9-b6a756c0b83a/",
-      "price": 75800,
-      "year": 2024,
-      "mileage": 7760,
-      "location": "FOOTHILL RANCH, CA",
-      "status": "active",
-      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/74767166-a697-4b99-b365-6055a96df9b0/0b4b9077-945a-4dc8-8bd5-54359c0229a4.jpeg",
-      "notes": "I am selling my 2024 Porsche Cayman Base  (6MT), GT Silver over Black.  I purchas ed the veh",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 66200,
-      "value_score": 25.8,
-      "value_label": "Stretched",
-      "value_delta": 9600
     },
     {
       "id": "cgu-466813025",
@@ -14339,6 +14319,26 @@
       "model": "S2000",
       "watch_id": "honda-s2000",
       "fair_value": 38800,
+      "value_score": null,
+      "value_label": null,
+      "value_delta": null
+    },
+    {
+      "id": "128539985",
+      "source": "bringatrailer",
+      "title": "2012 Porsche Cayman S",
+      "url": "https://bringatrailer.com/listing/2012-porsche-cayman-s-14/",
+      "price": null,
+      "year": 2012,
+      "mileage": null,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/IMG1-scaled-copy-2026-12-15-dw5-b66ea7592348cd2022325f2d83319d4d.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 39000,
       "value_score": null,
       "value_label": null,
       "value_delta": null
