@@ -1,6 +1,6 @@
 {
   "count": 719,
-  "refreshed_at": "2026-12-19T21:26:35.983689+00:00",
+  "refreshed_at": "2026-12-20T05:13:51.481350+00:00",
   "errors": [],
   "watches": [
     {
@@ -628,7 +628,7 @@
       "source": "bringatrailer",
       "title": "2016 Porsche Cayman GT4",
       "url": "https://bringatrailer.com/listing/2016-porsche-cayman-gt4-264/",
-      "price": 41000,
+      "price": 45000,
       "year": 2016,
       "mileage": null,
       "location": null,
@@ -641,7 +641,7 @@
       "fair_value": 107800,
       "value_score": 100.0,
       "value_label": "Great value",
-      "value_delta": -66800
+      "value_delta": -62800
     },
     {
       "id": "127453672",
@@ -722,26 +722,6 @@
       "value_score": 97.5,
       "value_label": "Great value",
       "value_delta": -16855
-    },
-    {
-      "id": "eb-v1|820493803932|0",
-      "source": "ebay",
-      "title": "2021 Porsche Cayman Sedan 4D",
-      "url": "https://www.ebay.com/itm/820493803932",
-      "price": 49400,
-      "year": 2021,
-      "mileage": 22050,
-      "location": "Miami, FL",
-      "status": "active",
-      "thumbnail": "https://i.ebayimg.com/images/g/4RgAAeSw7SRq-Itn/s-l640.jpg",
-      "notes": "Most new vehicles come with a factory wa rranty and some used vehicles have a rem aining fac",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 69000,
-      "value_score": 97.3,
-      "value_label": "Great value",
-      "value_delta": -19600
     },
     {
       "id": "117186127",
@@ -1424,6 +1404,26 @@
       "value_delta": -8510
     },
     {
+      "id": "cv-3007170468",
+      "source": "carvana",
+      "title": "2017 Porsche 718 Cayman",
+      "url": "https://www.carvana.com/vehicle/4991202",
+      "price": 46590,
+      "year": 2017,
+      "mileage": 43578,
+      "location": "Haines City, FL",
+      "status": "active",
+      "thumbnail": "https://partners.fastly.carvana.io/render/4af6k1blumjzujy49j8.jpg?o=BF-SecondaryLogo-WhiteText2-B",
+      "notes": "Dual Power Seats, Premium Plus Pkg, Spor t Chrono Pkg, Lane Change Assist, Porsch e Torque V",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 55800,
+      "value_score": 77.5,
+      "value_label": "Good value",
+      "value_delta": -9210
+    },
+    {
       "id": "cm-e8696f1a-66b6-4676-9ed3-f6ed91c7e99f",
       "source": "cars.com",
       "title": "2019 Porsche 718 Cayman Cayman",
@@ -1742,26 +1742,6 @@
       "value_score": 74.7,
       "value_label": "Good value",
       "value_delta": -4750
-    },
-    {
-      "id": "122924932",
-      "source": "bringatrailer",
-      "title": "2023 Porsche 718 Cayman GT4 RS Clubsport",
-      "url": "https://bringatrailer.com/listing/2023-porsche-718-cayman-gt4-rs-clubsport/",
-      "price": 155000,
-      "year": 2023,
-      "mileage": null,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/09/Add-ons_7-scaled-copy-2026-12-08-4wx-de6bd49a0736b415572e40f3efe4cfa7.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 181000,
-      "value_score": 73.9,
-      "value_label": "Good value",
-      "value_delta": -26000
     },
     {
       "id": "cm-ddf07682-06f5-45b2-b126-9c84c4b4c275",
@@ -3002,6 +2982,26 @@
       "value_score": 65.0,
       "value_label": "Good value",
       "value_delta": -4600
+    },
+    {
+      "id": "122924932",
+      "source": "bringatrailer",
+      "title": "2023 Porsche 718 Cayman GT4 RS Clubsport",
+      "url": "https://bringatrailer.com/listing/2023-porsche-718-cayman-gt4-rs-clubsport/",
+      "price": 165000,
+      "year": 2023,
+      "mileage": null,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/09/Add-ons_7-scaled-copy-2026-12-08-4wx-de6bd49a0736b415572e40f3efe4cfa7.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 181000,
+      "value_score": 64.7,
+      "value_label": "Fair value",
+      "value_delta": -16000
     },
     {
       "id": "cm-98549cc9-9376-4a96-a40e-4541cee604d0",
@@ -6864,10 +6864,10 @@
       "value_delta": 3394
     },
     {
-      "id": "eb-v1|128251671689|0",
+      "id": "eb-v1|128260763776|0",
       "source": "ebay",
       "title": "2023 Porsche Cayman",
-      "url": "https://www.ebay.com/itm/128251671689",
+      "url": "https://www.ebay.com/itm/128260763776",
       "price": 66398,
       "year": 2023,
       "mileage": 26243,
@@ -10704,6 +10704,26 @@
       "value_delta": 8590
     },
     {
+      "id": "cmp-5a034ddc-62a2-466b-bbec-bdcb624f36b1",
+      "source": "cars.com",
+      "title": "2008 Porsche Cayman Cayman",
+      "url": "https://www.cars.com/vehicledetail/5a034ddc-62a2-466b-bbec-bdcb624f36b1/",
+      "price": 17500,
+      "year": 2008,
+      "mileage": 115300,
+      "location": "BOULDER CITY, NV",
+      "status": "active",
+      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/262bed74-9c4e-4b66-838f-60907d0a9b47/1c9099b5-1bb7-42c4-8b05-8ce377b404f0.jpg",
+      "notes": "This Cayman is a great little car! Engin e runs great, AC works, comfortable leat her seats.",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 14000,
+      "value_score": 8.3,
+      "value_label": "Stretched",
+      "value_delta": 3500
+    },
+    {
       "id": "cgu-465243583",
       "source": "cargurus",
       "title": "2003 Honda S2000 Roadster",
@@ -11162,26 +11182,6 @@
       "value_score": 4.5,
       "value_label": "Stretched",
       "value_delta": 20998
-    },
-    {
-      "id": "cmp-5a034ddc-62a2-466b-bbec-bdcb624f36b1",
-      "source": "cars.com",
-      "title": "2008 Porsche Cayman Cayman",
-      "url": "https://www.cars.com/vehicledetail/5a034ddc-62a2-466b-bbec-bdcb624f36b1/",
-      "price": 17900,
-      "year": 2008,
-      "mileage": 115300,
-      "location": "BOULDER CITY, NV",
-      "status": "active",
-      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/262bed74-9c4e-4b66-838f-60907d0a9b47/1c9099b5-1bb7-42c4-8b05-8ce377b404f0.jpg",
-      "notes": "This Cayman is a great little car! Engin e runs great, AC works, comfortable leat her seats.",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 14000,
-      "value_score": 3.6,
-      "value_label": "Stretched",
-      "value_delta": 3900
     },
     {
       "id": "cm-9de8bfe5-8c79-4ca1-ad9b-9357e39ffd4f",
