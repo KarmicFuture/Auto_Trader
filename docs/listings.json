@@ -1,6 +1,6 @@
 {
-  "count": 712,
-  "refreshed_at": "2026-12-20T21:43:20.630124+00:00",
+  "count": 715,
+  "refreshed_at": "2026-12-21T05:50:10.617193+00:00",
   "errors": [],
   "watches": [
     {
@@ -628,7 +628,7 @@
       "source": "bringatrailer",
       "title": "2016 Porsche Cayman GT4",
       "url": "https://bringatrailer.com/listing/2016-porsche-cayman-gt4-264/",
-      "price": 46000,
+      "price": 47250,
       "year": 2016,
       "mileage": null,
       "location": null,
@@ -641,7 +641,7 @@
       "fair_value": 107800,
       "value_score": 100.0,
       "value_label": "Great value",
-      "value_delta": -61800
+      "value_delta": -60550
     },
     {
       "id": "cm-e398107f-9693-4f89-aeb4-7a1389e38eaa",
@@ -1384,6 +1384,26 @@
       "value_delta": -8510
     },
     {
+      "id": "cv-3007170468",
+      "source": "carvana",
+      "title": "2017 Porsche 718 Cayman",
+      "url": "https://www.carvana.com/vehicle/4991202",
+      "price": 46590,
+      "year": 2017,
+      "mileage": 43578,
+      "location": "Haines City, FL",
+      "status": "active",
+      "thumbnail": "https://partners.fastly.carvana.io/render/4af6k1blumjzujy49j8.jpg?o=BF-SecondaryLogo-WhiteText2-B",
+      "notes": "Dual Power Seats, Premium Plus Pkg, Spor t Chrono Pkg, Lane Change Assist, Porsch e Torque V",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 55800,
+      "value_score": 77.5,
+      "value_label": "Good value",
+      "value_delta": -9210
+    },
+    {
       "id": "cm-e8696f1a-66b6-4676-9ed3-f6ed91c7e99f",
       "source": "cars.com",
       "title": "2019 Porsche 718 Cayman Cayman",
@@ -1882,6 +1902,26 @@
       "value_score": 72.8,
       "value_label": "Good value",
       "value_delta": -7710
+    },
+    {
+      "id": "cv-3007193817",
+      "source": "carvana",
+      "title": "2018 Porsche 718 Cayman",
+      "url": "https://www.carvana.com/vehicle/4979246",
+      "price": 46590,
+      "year": 2018,
+      "mileage": 55396,
+      "location": "Winder, GA",
+      "status": "active",
+      "thumbnail": "https://partners.fastly.carvana.io/render/fs94vbp5khn5kbxdtjzb.jpg?o=BF-SecondaryLogo-WhiteText2-B",
+      "notes": "\"Burmester Surround Sound, AM/FM/HD Radi o, Bluetooth Wireless, CD/MP3 (Single Di sc), DVD S",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 53900,
+      "value_score": 72.6,
+      "value_label": "Good value",
+      "value_delta": -7310
     },
     {
       "id": "cgu-466916264",
@@ -2682,6 +2722,26 @@
       "value_score": 66.5,
       "value_label": "Good value",
       "value_delta": -2203
+    },
+    {
+      "id": "cv-3007138464",
+      "source": "carvana",
+      "title": "2018 Porsche 718 Cayman",
+      "url": "https://www.carvana.com/vehicle/4955136",
+      "price": 55990,
+      "year": 2018,
+      "mileage": 17958,
+      "location": "Tolleson, AZ",
+      "status": "active",
+      "thumbnail": "https://partners.fastly.carvana.io/render/eejwf83i0y4xvopt4k4w.jpg?o=BF-SecondaryLogo-WhiteText2-B",
+      "notes": "Head Curtain Air Bags, Knee Air Bags, Du al Air Bags, Backup Camera, Side Air Bag s, Alarm S",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 62100,
+      "value_score": 66.4,
+      "value_label": "Good value",
+      "value_delta": -6110
     },
     {
       "id": "cm-72ca44c1-ac71-4d01-bf48-5448c70e7159",
@@ -5104,6 +5164,26 @@
       "value_delta": 94
     },
     {
+      "id": "cmp-350f2f6e-c1d1-401c-8eca-c3bd9807773b",
+      "source": "cars.com",
+      "title": "2000 Honda S2000",
+      "url": "https://www.cars.com/vehicledetail/350f2f6e-c1d1-401c-8eca-c3bd9807773b/",
+      "price": 32999,
+      "year": 2000,
+      "mileage": 39999,
+      "location": "LA HABRA, CA",
+      "status": "active",
+      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/7597a1d1-5a2a-4d77-911a-749e62a67f5f/b72547ec-1a4c-463d-bd2e-c6edc0016b2f.jpg",
+      "notes": "AP1 S2000 finished in Berlina Black over  black leather with just 39,999 original  miles. Po",
+      "make": "Honda",
+      "model": "S2000",
+      "watch_id": "honda-s2000",
+      "fair_value": 32900,
+      "value_score": 49.5,
+      "value_label": "Fair value",
+      "value_delta": 99
+    },
+    {
       "id": "cm-7691d113-e860-42ef-8a69-e6766bf49e5c",
       "source": "cars.com",
       "title": "2005 Honda S2000",
@@ -6924,26 +7004,6 @@
       "value_delta": 4920
     },
     {
-      "id": "128539985",
-      "source": "bringatrailer",
-      "title": "2012 Porsche Cayman S",
-      "url": "https://bringatrailer.com/listing/2012-porsche-cayman-s-14/",
-      "price": 42000,
-      "year": 2012,
-      "mileage": null,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/IMG1-scaled-copy-2026-12-15-dw5-b66ea7592348cd2022325f2d83319d4d.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 39000,
-      "value_score": 37.2,
-      "value_label": "Soft value",
-      "value_delta": 3000
-    },
-    {
       "id": "cgu-465658119",
       "source": "cargurus",
       "title": "2018 Porsche 718 Cayman GTS",
@@ -7242,6 +7302,26 @@
       "value_score": 35.0,
       "value_label": "Soft value",
       "value_delta": 3310
+    },
+    {
+      "id": "128539985",
+      "source": "bringatrailer",
+      "title": "2012 Porsche Cayman S",
+      "url": "https://bringatrailer.com/listing/2012-porsche-cayman-s-14/",
+      "price": 42500,
+      "year": 2012,
+      "mileage": null,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/IMG1-scaled-copy-2026-12-15-dw5-b66ea7592348cd2022325f2d83319d4d.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 39000,
+      "value_score": 35.0,
+      "value_label": "Soft value",
+      "value_delta": 3500
     },
     {
       "id": "cgu-460437023",
@@ -8611,7 +8691,7 @@
       "price": 65659,
       "year": 2023,
       "mileage": 46100,
-      "location": "Ontario, CA",
+      "location": "La Puente, CA",
       "status": "active",
       "thumbnail": "https://i.ebayimg.com/images/g/Ld0AAeSwuI1q2PhP/s-l960.jpg",
       "notes": "Air Conditioning, Dual Air Bags, Panoram a Roof, Power Steering, Heated Seats, Ve ntilated S",
@@ -11124,10 +11204,10 @@
       "value_delta": 3900
     },
     {
-      "id": "eb-v1|237251174223|0",
+      "id": "eb-v1|237263267345|0",
       "source": "ebay",
       "title": "2021 Porsche Cayman Turbo",
-      "url": "https://www.ebay.com/itm/237251174223",
+      "url": "https://www.ebay.com/itm/237263267345",
       "price": 79900,
       "year": 2021,
       "mileage": 27274,
@@ -14179,26 +14259,6 @@
       "model": "Cayman",
       "watch_id": "porsche-cayman",
       "fair_value": 17700,
-      "value_score": null,
-      "value_label": null,
-      "value_delta": null
-    },
-    {
-      "id": "hem-37635",
-      "source": "hemmings",
-      "title": "2008 Honda S2000",
-      "url": "https://www.hemmings.com/auction/2008-honda-s2000-londonderry-nh-978912",
-      "price": null,
-      "year": 2008,
-      "mileage": 41993,
-      "location": "Londonderry, 03053",
-      "status": "active",
-      "thumbnail": "https://thumbor-auction.hmn.com/WF-pdo6ENpkyRuLRIDDtRjjIviw=/900x0/filters:format(webp)/4730206/hero.jpg",
-      "notes": "This low-mileage 2008 Honda S2000 Conver tible has been driven only occasionally  in its rec",
-      "make": "Honda",
-      "model": "S2000",
-      "watch_id": "honda-s2000",
-      "fair_value": 38800,
       "value_score": null,
       "value_label": null,
       "value_delta": null
