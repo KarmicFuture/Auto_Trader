@@ -1,6 +1,6 @@
 {
   "count": 701,
-  "refreshed_at": "2026-12-23T23:09:15.250445+00:00",
+  "refreshed_at": "2026-12-24T06:17:39.935450+00:00",
   "errors": [],
   "watches": [
     {
@@ -23,26 +23,6 @@
     }
   ],
   "listings": [
-    {
-      "id": "128229636",
-      "source": "bringatrailer",
-      "title": "4k-Mile 2022 Porsche 718 Cayman GT4 6-Speed",
-      "url": "https://bringatrailer.com/listing/2022-porsche-718-cayman-gt4-47/",
-      "price": 26,
-      "year": 2022,
-      "mileage": 4000,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/2022_porsche_718-cayman-gt4_2022_porsche_718-cayman-gt4_3cb42afc-d31e-43e7-b02c-db45bd87ef6c-hhXKYE-c16ebdd164bca71ffec9baf5b32f9a80-69ea712f704800eabf7298-d9566959e1980a3c2dcc8efba4a7fe2f.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 120000,
-      "value_score": 100.0,
-      "value_label": "Great value",
-      "value_delta": -119974
-    },
     {
       "id": "122519937",
       "source": "bringatrailer",
@@ -484,26 +464,6 @@
       "value_delta": -74300
     },
     {
-      "id": "128265805",
-      "source": "bringatrailer",
-      "title": "15k-Mile 2004 Honda S2000",
-      "url": "https://bringatrailer.com/listing/2004-honda-s2000-246/",
-      "price": 23000,
-      "year": 2004,
-      "mileage": 15000,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/2004_honda_s2000_2004_honda_s2000_8543d685-4833-4099-9da7-e7f2fa8aeb01-6cT1BX-4496ffb6766a531bd76e5abf16393f3b-39c435a9be0aa5b8f5170c0c7cca9b0a-scaled-1-co-e705673b74d810e042bc4b2e62ff94fd.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Honda",
-      "model": "S2000",
-      "watch_id": "honda-s2000",
-      "fair_value": 42100,
-      "value_score": 100.0,
-      "value_label": "Great value",
-      "value_delta": -19100
-    },
-    {
       "id": "cm-23255de5-ab42-4d5c-ba80-ed51c8fc6436",
       "source": "cars.com",
       "title": "2005 Honda S2000",
@@ -542,6 +502,26 @@
       "value_score": 100.0,
       "value_label": "Great value",
       "value_delta": -11241
+    },
+    {
+      "id": "128265805",
+      "source": "bringatrailer",
+      "title": "15k-Mile 2004 Honda S2000",
+      "url": "https://bringatrailer.com/listing/2004-honda-s2000-246/",
+      "price": 27250,
+      "year": 2004,
+      "mileage": 15000,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/2004_honda_s2000_2004_honda_s2000_8543d685-4833-4099-9da7-e7f2fa8aeb01-6cT1BX-4496ffb6766a531bd76e5abf16393f3b-39c435a9be0aa5b8f5170c0c7cca9b0a-scaled-1-co-e705673b74d810e042bc4b2e62ff94fd.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Honda",
+      "model": "S2000",
+      "watch_id": "honda-s2000",
+      "fair_value": 42100,
+      "value_score": 100.0,
+      "value_label": "Great value",
+      "value_delta": -14850
     },
     {
       "id": "cgu-465130307",
@@ -1884,6 +1864,26 @@
       "value_delta": -6401
     },
     {
+      "id": "eb-v1|287814614967|0",
+      "source": "ebay",
+      "title": "2019 Porsche Cayman Base",
+      "url": "https://www.ebay.com/itm/287814614967",
+      "price": 42899,
+      "year": 2019,
+      "mileage": 79635,
+      "location": "Miami, FL",
+      "status": "active",
+      "thumbnail": "https://i.ebayimg.com/images/g/waoAAeSwAA1rLJ2M/s-l640.jpg",
+      "notes": "New Vehicles come with a full-factory wa rranty. Used vehicles may have a remaini ng-factory",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 49300,
+      "value_score": 71.6,
+      "value_label": "Good value",
+      "value_delta": -6401
+    },
+    {
       "id": "tc-JHMAP1147YT001016",
       "source": "truecar",
       "title": "2000 Honda S2000 Base",
@@ -2082,6 +2082,26 @@
       "value_score": 70.6,
       "value_label": "Good value",
       "value_delta": -7097
+    },
+    {
+      "id": "cv-3007254742",
+      "source": "carvana",
+      "title": "2018 Porsche 718 Cayman",
+      "url": "https://www.carvana.com/vehicle/4998028",
+      "price": 48990,
+      "year": 2018,
+      "mileage": 46886,
+      "location": "North Las Vegas, NV",
+      "status": "active",
+      "thumbnail": "https://partners.fastly.carvana.io/render/whual6s9obxyhopylhsc.jpg?o=BF-SecondaryLogo-WhiteText2-B",
+      "notes": "\"Burmester Surround Sound, AM/FM/HD Radi o, Bluetooth Wireless, CD/MP3 (Single Di sc), DVD S",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 55800,
+      "value_score": 70.3,
+      "value_label": "Good value",
+      "value_delta": -6810
     },
     {
       "id": "cgu-466670502",
@@ -3722,6 +3742,26 @@
       "value_score": 58.8,
       "value_label": "Fair value",
       "value_delta": -2050
+    },
+    {
+      "id": "eb-v1|168945330837|0",
+      "source": "ebay",
+      "title": "2017 Porsche Cayman Coupe",
+      "url": "https://www.ebay.com/itm/168945330837",
+      "price": 57498,
+      "year": 2017,
+      "mileage": 21458,
+      "location": "Exton, PA",
+      "status": "active",
+      "thumbnail": "https://i.ebayimg.com/images/g/vzQAAeSwVWtrLHGR/s-l1200.jpg",
+      "notes": "- Exterior Color:\n- Rhodium Silver Metal lic\n- Interior Color:\n- Black/Bordeaux R ed\nMost ne",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 60700,
+      "value_score": 58.8,
+      "value_label": "Fair value",
+      "value_delta": -3202
     },
     {
       "id": "cmp-9f2ff993-01e1-4de0-8a57-cec4d0f0298d",
@@ -5864,26 +5904,6 @@
       "value_delta": 2520
     },
     {
-      "id": "cv-3007179155",
-      "source": "carvana",
-      "title": "2014 Porsche Cayman",
-      "url": "https://www.carvana.com/vehicle/4985180",
-      "price": 46590,
-      "year": 2014,
-      "mileage": 31796,
-      "location": "Winder, GA",
-      "status": "active",
-      "thumbnail": "https://partners.fastly.carvana.io/render/3swtbrythnycqkcsjpo.jpg?o=BF-SecondaryLogo-WhiteText2-B",
-      "notes": "\"6-Cyl, 2.7 Liter, Auto, 7-Spd w/PDK Man ual, Manual, 6-Spd, RWD, Rear Spoiler, F og Lights,",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 45500,
-      "value_score": 46.0,
-      "value_label": "Fair value",
-      "value_delta": 1090
-    },
-    {
       "id": "cm-48512954-79e9-4bb6-94b9-3670d9e759dc",
       "source": "cars.com",
       "title": "2002 Honda S2000",
@@ -5984,10 +6004,10 @@
       "value_delta": 1394
     },
     {
-      "id": "eb-v1|820498665139|0",
+      "id": "eb-v1|820518221962|0",
       "source": "ebay",
       "title": "2023 Porsche Cayman",
-      "url": "https://www.ebay.com/itm/820498665139",
+      "url": "https://www.ebay.com/itm/820518221962",
       "price": 66697,
       "year": 2023,
       "mileage": 15608,
@@ -6324,10 +6344,10 @@
       "value_delta": 1795
     },
     {
-      "id": "eb-v1|128259146355|0",
+      "id": "eb-v1|128267322633|0",
       "source": "ebay",
       "title": "2023 Porsche Cayman",
-      "url": "https://www.ebay.com/itm/128259146355",
+      "url": "https://www.ebay.com/itm/128267322633",
       "price": 63398,
       "year": 2023,
       "mileage": 34178,
@@ -7802,26 +7822,6 @@
       "value_score": 31.1,
       "value_label": "Soft value",
       "value_delta": 7500
-    },
-    {
-      "id": "128539985",
-      "source": "bringatrailer",
-      "title": "2012 Porsche Cayman S",
-      "url": "https://bringatrailer.com/listing/2012-porsche-cayman-s-14/",
-      "price": 43500,
-      "year": 2012,
-      "mileage": null,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/IMG1-scaled-copy-2026-12-15-dw5-b66ea7592348cd2022325f2d83319d4d.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 39000,
-      "value_score": 30.8,
-      "value_label": "Soft value",
-      "value_delta": 4500
     },
     {
       "id": "cm-9d0d8189-ad85-438f-9dbe-cbf6805fe8f8",
@@ -10684,10 +10684,10 @@
       "value_delta": 8090
     },
     {
-      "id": "eb-v1|377746332072|0",
+      "id": "eb-v1|257913620314|0",
       "source": "ebay",
       "title": "2021 Porsche Cayman Turbo S Premium Package PCCB PDCC Sport...",
-      "url": "https://www.ebay.com/itm/377746332072",
+      "url": "https://www.ebay.com/itm/257913620314",
       "price": 92273,
       "year": 2021,
       "mileage": 4144,
@@ -13144,10 +13144,10 @@
       "value_delta": 21815
     },
     {
-      "id": "eb-v1|237258579968|0",
+      "id": "eb-v1|237271068645|0",
       "source": "ebay",
       "title": "2024 Porsche Cayman 4S",
-      "url": "https://www.ebay.com/itm/237258579968",
+      "url": "https://www.ebay.com/itm/237271068645",
       "price": 89900,
       "year": 2024,
       "mileage": 21674,
@@ -13544,10 +13544,10 @@
       "value_delta": 81600
     },
     {
-      "id": "eb-v1|237270515430|0",
+      "id": "eb-v1|237270821227|0",
       "source": "ebay",
       "title": "2022 Porsche 718 Base",
-      "url": "https://www.ebay.com/itm/237270515430",
+      "url": "https://www.ebay.com/itm/237270821227",
       "price": 132900,
       "year": 2022,
       "mileage": 13128,
