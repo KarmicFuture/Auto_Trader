@@ -1,6 +1,6 @@
 {
   "count": 714,
-  "refreshed_at": "2026-12-24T23:01:52.487766+00:00",
+  "refreshed_at": "2026-12-25T06:19:42.453688+00:00",
   "errors": [],
   "watches": [
     {
@@ -264,6 +264,26 @@
       "value_delta": -10901
     },
     {
+      "id": "120783430",
+      "source": "bringatrailer",
+      "title": "3k-Mile 2016 Porsche Cayman GT4",
+      "url": "https://bringatrailer.com/listing/2016-porsche-cayman-gt4-254/",
+      "price": 10000,
+      "year": 2016,
+      "mileage": 3000,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/08/740A2101-scaled-copy-2026-12-22-3mh-1e7de2c0280b735457c3534e14ff014e.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 114500,
+      "value_score": 100.0,
+      "value_label": "Great value",
+      "value_delta": -104500
+    },
+    {
       "id": "cgu-424077779",
       "source": "cargurus",
       "title": "2002 Honda S2000 Roadster",
@@ -504,26 +524,6 @@
       "value_delta": -11241
     },
     {
-      "id": "128265805",
-      "source": "bringatrailer",
-      "title": "15k-Mile 2004 Honda S2000",
-      "url": "https://bringatrailer.com/listing/2004-honda-s2000-246/",
-      "price": 28000,
-      "year": 2004,
-      "mileage": 15000,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/2004_honda_s2000_2004_honda_s2000_8543d685-4833-4099-9da7-e7f2fa8aeb01-6cT1BX-4496ffb6766a531bd76e5abf16393f3b-39c435a9be0aa5b8f5170c0c7cca9b0a-scaled-1-co-e705673b74d810e042bc4b2e62ff94fd.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Honda",
-      "model": "S2000",
-      "watch_id": "honda-s2000",
-      "fair_value": 42100,
-      "value_score": 100.0,
-      "value_label": "Great value",
-      "value_delta": -14100
-    },
-    {
       "id": "cgu-465130307",
       "source": "cargurus",
       "title": "2018 Porsche 718 Cayman",
@@ -582,26 +582,6 @@
       "value_score": 100.0,
       "value_label": "Great value",
       "value_delta": -19551
-    },
-    {
-      "id": "129233862",
-      "source": "bringatrailer",
-      "title": "2023 Porsche 718 Cayman GT4 RS Weissach",
-      "url": "https://bringatrailer.com/listing/2023-porsche-718-cayman-gt4-rs-95/",
-      "price": 103456,
-      "year": 2023,
-      "mileage": null,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/gt4RSs-5-scaled-8933dcccd9c70ee6e22763f81574dcee.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 181000,
-      "value_score": 100.0,
-      "value_label": "Great value",
-      "value_delta": -77544
     },
     {
       "id": "cm-e398107f-9693-4f89-aeb4-7a1389e38eaa",
@@ -1402,6 +1382,26 @@
       "value_score": 78.7,
       "value_label": "Good value",
       "value_delta": -18830
+    },
+    {
+      "id": "129233862",
+      "source": "bringatrailer",
+      "title": "2023 Porsche 718 Cayman GT4 RS Weissach",
+      "url": "https://bringatrailer.com/listing/2023-porsche-718-cayman-gt4-rs-95/",
+      "price": 150000,
+      "year": 2023,
+      "mileage": null,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/12/gt4RSs-5-scaled-8933dcccd9c70ee6e22763f81574dcee.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 181000,
+      "value_score": 78.5,
+      "value_label": "Good value",
+      "value_delta": -31000
     },
     {
       "id": "cgu-455397430",
@@ -6824,10 +6824,10 @@
       "value_delta": 3098
     },
     {
-      "id": "eb-v1|128260763776|0",
+      "id": "eb-v1|128268839631|0",
       "source": "ebay",
       "title": "2023 Porsche Cayman",
-      "url": "https://www.ebay.com/itm/128260763776",
+      "url": "https://www.ebay.com/itm/128268839631",
       "price": 66398,
       "year": 2023,
       "mileage": 26243,
@@ -8971,7 +8971,7 @@
       "price": 53999,
       "year": 2016,
       "mileage": 31185,
-      "location": "Hialeah, FL",
+      "location": "Hollywood, FL",
       "status": "active",
       "thumbnail": "https://i.ebayimg.com/images/g/8EAAAeSw0vlrKsCM/s-l960.jpg",
       "notes": null,
@@ -9844,10 +9844,10 @@
       "value_delta": 23298
     },
     {
-      "id": "eb-v1|267875455764|0",
+      "id": "eb-v1|267881712539|0",
       "source": "ebay",
       "title": "2021 Porsche Cayman Turbo S Sedan 4D",
-      "url": "https://www.ebay.com/itm/267875455764",
+      "url": "https://www.ebay.com/itm/267881712539",
       "price": 77950,
       "year": 2021,
       "mileage": 40991,
@@ -10024,6 +10024,26 @@
       "value_delta": 4621
     },
     {
+      "id": "eb-v1|820515462052|0",
+      "source": "ebay",
+      "title": "2020 Porsche Cayman Turbo",
+      "url": "https://www.ebay.com/itm/820515462052",
+      "price": 67018,
+      "year": 2020,
+      "mileage": 55921,
+      "location": "West Covina, CA",
+      "status": "active",
+      "thumbnail": "https://i.ebayimg.com/images/g/U9YAAeSw9B5q956s/s-l1600.jpg",
+      "notes": "- Exterior Color:\n- Dolomite Silver Meta llic\n- Interior Color:\n- Black\nMost new  vehicles c",
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 55200,
+      "value_score": 14.3,
+      "value_label": "Stretched",
+      "value_delta": 11818
+    },
+    {
       "id": "cm-72ee81f9-031c-4ba1-8ee0-901605003ffb",
       "source": "cars.com",
       "title": "2024 Porsche 718 Cayman GTS 4.0",
@@ -10162,26 +10182,6 @@
       "value_score": 12.6,
       "value_label": "Stretched",
       "value_delta": 24721
-    },
-    {
-      "id": "eb-v1|820515462052|0",
-      "source": "ebay",
-      "title": "2020 Porsche Cayman Turbo",
-      "url": "https://www.ebay.com/itm/820515462052",
-      "price": 67641,
-      "year": 2020,
-      "mileage": 55921,
-      "location": "West Covina, CA",
-      "status": "active",
-      "thumbnail": "https://i.ebayimg.com/images/g/U9YAAeSw9B5q956s/s-l1600.jpg",
-      "notes": "- Exterior Color:\n- Dolomite Silver Meta llic\n- Interior Color:\n- Black\nMost new  vehicles c",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 55200,
-      "value_score": 12.4,
-      "value_label": "Stretched",
-      "value_delta": 12441
     },
     {
       "id": "cm-c2d6be2b-c70e-4f74-a764-2173206a4027",
