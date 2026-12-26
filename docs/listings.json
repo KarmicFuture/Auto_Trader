@@ -1,6 +1,6 @@
 {
-  "count": 698,
-  "refreshed_at": "2026-12-25T23:01:14.036811+00:00",
+  "count": 695,
+  "refreshed_at": "2026-12-26T06:06:27.933735+00:00",
   "errors": [],
   "watches": [
     {
@@ -1124,26 +1124,6 @@
       "value_delta": -11601
     },
     {
-      "id": "120783430",
-      "source": "bringatrailer",
-      "title": "3k-Mile 2016 Porsche Cayman GT4",
-      "url": "https://bringatrailer.com/listing/2016-porsche-cayman-gt4-254/",
-      "price": 92500,
-      "year": 2016,
-      "mileage": 3000,
-      "location": null,
-      "status": "live",
-      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/08/740A2101-scaled-copy-2026-12-22-3mh-1e7de2c0280b735457c3534e14ff014e.jpg?w=470&h=318&crop=1",
-      "notes": null,
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 114500,
-      "value_score": 82.0,
-      "value_label": "Great value",
-      "value_delta": -22000
-    },
-    {
       "id": "124488824",
       "source": "bringatrailer",
       "title": "Meyers Manx",
@@ -1202,6 +1182,26 @@
       "value_score": 80.1,
       "value_label": "Great value",
       "value_delta": -6601
+    },
+    {
+      "id": "120783430",
+      "source": "bringatrailer",
+      "title": "3k-Mile 2016 Porsche Cayman GT4",
+      "url": "https://bringatrailer.com/listing/2016-porsche-cayman-gt4-254/",
+      "price": 94000,
+      "year": 2016,
+      "mileage": 3000,
+      "location": null,
+      "status": "live",
+      "thumbnail": "https://bringatrailer.com/wp-content/uploads/2026/08/740A2101-scaled-copy-2026-12-22-3mh-1e7de2c0280b735457c3534e14ff014e.jpg?w=470&h=318&crop=1",
+      "notes": null,
+      "make": "Porsche",
+      "model": "Cayman",
+      "watch_id": "porsche-cayman",
+      "fair_value": 114500,
+      "value_score": 79.8,
+      "value_label": "Good value",
+      "value_delta": -20500
     },
     {
       "id": "cm-ba26931c-8e20-482c-b90a-ff6135e34d95",
@@ -1422,26 +1422,6 @@
       "value_score": 77.4,
       "value_label": "Good value",
       "value_delta": -8850
-    },
-    {
-      "id": "cmp-406db244-3942-4ebd-b4e2-e446be039bde",
-      "source": "cars.com",
-      "title": "2005 Honda S2000",
-      "url": "https://www.cars.com/vehicledetail/406db244-3942-4ebd-b4e2-e446be039bde/",
-      "price": 29900,
-      "year": 2005,
-      "mileage": 52590,
-      "location": "LUBBOCK, TX",
-      "status": "active",
-      "thumbnail": "https://platform.cstatic-images.com/xlarge/in/v2/p2p/486270ae-0dd3-4353-a651-8b3b826d1180/3116fbce-217d-4ff8-afab-84fab70f4bd4",
-      "notes": "New tires Great car never raced",
-      "make": "Honda",
-      "model": "S2000",
-      "watch_id": "honda-s2000",
-      "fair_value": 35700,
-      "value_score": 77.1,
-      "value_label": "Good value",
-      "value_delta": -5800
     },
     {
       "id": "cgu-456602202",
@@ -1982,26 +1962,6 @@
       "value_score": 71.1,
       "value_label": "Good value",
       "value_delta": -7838
-    },
-    {
-      "id": "abt-561594142",
-      "source": "autobytel",
-      "title": "2018 Porsche 718 Cayman",
-      "url": "//www.autotempest.com/details/abt-561594142",
-      "price": 43174,
-      "year": 2018,
-      "mileage": 76115,
-      "location": "Farmingdale, NY",
-      "status": "active",
-      "thumbnail": "https://images.autotrader.com/hn/c/6619588d2dc4414faaedf886cc988e6b.jpg",
-      "notes": "Stoler Lexus 2018 Porsche 718 Cayman Base Carrara Whi te Metallic RWD 6-Speed Manual 2.0L Turb ocharged--",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 49400,
-      "value_score": 71.0,
-      "value_label": "Good value",
-      "value_delta": -6226
     },
     {
       "id": "124249937",
@@ -4122,26 +4082,6 @@
       "value_score": 55.2,
       "value_label": "Fair value",
       "value_delta": -1000
-    },
-    {
-      "id": "cv-3006981563",
-      "source": "carvana",
-      "title": "2014 Porsche Cayman",
-      "url": "https://www.carvana.com/vehicle/4919671",
-      "price": 38990,
-      "year": 2014,
-      "mileage": 64880,
-      "location": "West Memphis, AR",
-      "status": "active",
-      "thumbnail": "https://partners.fastly.carvana.io/render/c09t2m6zk9zeia3g8mk.jpg?o=BF-SecondaryLogo-WhiteText2-B",
-      "notes": "\"6-Cyl, 2.7 Liter, Auto, 7-Spd w/PDK Man ual, Manual, 6-Spd, RWD, Rear Spoiler, F og Lights,",
-      "make": "Porsche",
-      "model": "Cayman",
-      "watch_id": "porsche-cayman",
-      "fair_value": 40200,
-      "value_score": 55.0,
-      "value_label": "Fair value",
-      "value_delta": -1210
     },
     {
       "id": "cgu-466319716",
@@ -10764,10 +10704,10 @@
       "value_delta": 29998
     },
     {
-      "id": "eb-v1|237263267345|0",
+      "id": "eb-v1|237275807620|0",
       "source": "ebay",
       "title": "2021 Porsche Cayman Turbo",
-      "url": "https://www.ebay.com/itm/237263267345",
+      "url": "https://www.ebay.com/itm/237275807620",
       "price": 78900,
       "year": 2021,
       "mileage": 27274,
